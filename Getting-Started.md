@@ -1,4 +1,7 @@
-## If you want a comprehensive tutorial, this page is perfect for you. If you just need the abbreviated version, check out the [Quick Start](https://github.com/gr8pefish/IronBackpacks/wiki/Quick-Start) page.
+### If you want a comprehensive tutorial, this page is perfect for you. 
+* If you just need the abbreviated version, check out the [Quick Start](https://github.com/gr8pefish/IronBackpacks/wiki/Quick-Start) page.
+
+***
 
 To get started in this mod you will need to craft a 'Basic Backpack'. This requires 8 leather and a chest:
 ![](http://i.imgur.com/4PLRLGe.png)
@@ -11,9 +14,7 @@ For now, let's open the backpack, simply by right clicking it:
 
 ![](http://i.imgur.com/BrXqMAl.png)
 
-Here you can see a normal inventory to store items, just like a chest. Nothing unusual here. You can also
-
-![](http://i.imgur.com/BrXqMAl.png)
-![](http://i.imgur.com/BrXqMAl.png)
+Here you can see a normal inventory to store items, just like a chest. Nothing unusual here. What is unique is the ability to shift-right click to open the alternate inventory of the backpack.
+![](http://i.imgur.com/UWQaZRI.png)
 
 
