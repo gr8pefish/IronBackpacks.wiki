@@ -1,6 +1,7 @@
 ### Navigation
 * [Overview](https://github.com/gr8pefish/IronBackpacks/wiki/Overview)
 * Getting Started
+    * [Quick Start]
 * Backpacks
 * Upgrades
   * Overview
