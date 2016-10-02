@@ -1,3 +1,7 @@
 ### Navigation
-* t1
-te
+* Overview
+* Getting Started
+* Upgrades
+* Miscellaneous
+  * Permissions
+  * Credits 
