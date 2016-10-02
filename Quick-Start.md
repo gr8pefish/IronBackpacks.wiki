@@ -1,0 +1,1 @@
+This page is for players who are accustomed to modded Minecraft that simply want the relevant information about the mod in a  quick manner.
