@@ -1,7 +1,34 @@
 ### Navigation
 * Overview
 * Getting Started
+* Backpacks
 * Upgrades
+  * Overview
+  * Button Upgrade
+  * Compression Upgrades
+    * Compression Upgrade
+    * Small Compression Upgrade
+    * Decompressing Upgrade
+  * Damage Bar Upgrade
+  * Filter Upgrades
+    * Basic Filter Upgrade
+    * Fuzzy Filter Upgrade
+    * Ore Dictionary Filter Upgrade
+    * Mod Specific Filter Upgrade
+    * Mining Filter Upgrade
+    * Advanced Filter Upgrade
+    * Void Filter Upgrade
+  * Resupply Upgrade
+  * Nesting Upgrades
+    * Nesting Upgrade
+    * Advanced Nesting Upgrade
+  * Depth Upgrade
+  * Quick Deposit Upgrades
+    * Quick Deposit Upgrade
+    * Precise Quick Deposit Upgrade
+  * Eternity Upgrade
+  * Additional Upgrade Points Upgrade
+  * Renaming Upgrade
 * Miscellaneous
   * Permissions
   * Credits 
