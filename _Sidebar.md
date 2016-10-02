@@ -30,6 +30,7 @@
   * Eternity Upgrade
   * Additional Upgrade Points Upgrade
   * Renaming Upgrade
+* [Cross-Mod Integration](https://github.com/gr8pefish/IronBackpacks/wiki/Mod-Integration)
 * Miscellaneous
   * Permissions
   * Credits 
