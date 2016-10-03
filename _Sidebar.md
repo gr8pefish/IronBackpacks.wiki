@@ -2,8 +2,13 @@
 * [Overview](https://github.com/gr8pefish/IronBackpacks/wiki/Overview)
 * [Getting Started](https://github.com/gr8pefish/IronBackpacks/wiki/Getting-Started)
     * [Quick Start](https://github.com/gr8pefish/IronBackpacks/wiki/Quick-Start)
-* Backpacks
-* Upgrades
+ 
+**Backpacks**
+  * Overview
+  * Controls
+  * Tier System
+
+**Upgrades**
   * Overview
   * Button Upgrade
   * Compression Upgrades
@@ -30,6 +35,8 @@
   * Eternity Upgrade
   * Additional Upgrade Points Upgrade
   * Renaming Upgrade
+
+**Other**
 * [Cross-Mod Integration](https://github.com/gr8pefish/IronBackpacks/wiki/Mod-Integration)
 * Miscellaneous
   * Permissions
