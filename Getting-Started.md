@@ -1,3 +1,19 @@
+## Recommended Mods
+
+Make sure you have JEI (Just Enough Items) installed so you can see all the recipes and in-game documentation.
+
+## Basic Steps
+
+Craft a backpack. Add upgrades to it. Increase the tier of the backpack. Add more upgrades. Enjoy!
+
+## What Next?
+
+Check out all the rest of the wiki for details!
+
+.
+***
+.
+
 ### If you want a comprehensive tutorial, this page is perfect for you. 
 * If you just need the abbreviated version, check out the [Quick Start](https://github.com/gr8pefish/IronBackpacks/wiki/Quick-Start) page.
 
