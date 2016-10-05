@@ -2,6 +2,7 @@
 * [Overview](https://github.com/gr8pefish/IronBackpacks/wiki/Overview)
 * [Getting Started](https://github.com/gr8pefish/IronBackpacks/wiki/Getting-Started)
     * [Quick Start](https://github.com/gr8pefish/IronBackpacks/wiki/Quick-Start)
+    * Tips And Tricks
  
 **Backpacks**
   * Overview
