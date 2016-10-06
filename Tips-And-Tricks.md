@@ -2,7 +2,7 @@ This page is for any miscellaneous tips and tricks that may not be immediately a
 
 Note that all of this information is in the wiki in the respective locations, this page just houses a collection of them.
 
-- Right click pack to open when in another open pack
-- Scroll in adv. filter
-- Tips with filters
-- Common setups
+- You can right click any backpack item to open it directly when in any backpack's inventory (very helpful for nested backpacks).
+- You can scroll the mousewheel to quickly navigate through slots in the advanced filter.
+- Tips with filters.
+- Common setups.
