@@ -1,5 +1,5 @@
 ### Navigation
-* [Overview](https://github.com/gr8pefish/IronBackpacks/wiki/Overview)
+* [Home](https://github.com/gr8pefish/IronBackpacks/wiki)
 * [Getting Started](https://github.com/gr8pefish/IronBackpacks/wiki/Getting-Started)
     * [Quick Start](https://github.com/gr8pefish/IronBackpacks/wiki/Quick-Start)
     * Tips And Tricks
