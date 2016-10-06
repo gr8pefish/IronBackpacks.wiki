@@ -8,7 +8,7 @@ This wiki applied to Iron Backpacks version 2.2.x
 
 ![](http://i.imgur.com/urgSyVQ.png)
 
-This mod adds tiered backpacks (Basic, Iron, Gold, and Diamond), each of which can be upgraded from the previous tier to give more storage room as well as more upgrade points. Higher tiers (i.e. Iron and above) require a specialization, either maximizing the upgrade points or the raw storage space. These upgrade points can be used to apply a number of upgrades (over 20 different ones) to the backpack to improve its functionality. Specific information about each upgrade can be found in the sidebar. Each backpack can be equipped, making it render on the player.
+This mod adds tiered backpacks (Basic, Iron, Gold, and Diamond), each of which can be upgraded from the previous tier to give more storage room as well as more upgrade points. Higher tiers (i.e. Iron and above) require a specialization, either maximizing the upgrade points or the raw storage space. Upgrade points can be used to apply a number of upgrades (over 20 different ones) to the backpack to improve its functionality. Specific information about each upgrade can be found in the sidebar. Each backpack can be equipped, making it render on the player.
 
 In addition, an extensive configuration file is included with this mod, allowing you to customize nearly every aspect of the mod if you feel as if my recipes/backpack sizes/default settings/etc. does not fit into your idea of balance.
 
