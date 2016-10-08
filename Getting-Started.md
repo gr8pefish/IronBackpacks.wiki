@@ -4,7 +4,7 @@ Make sure you have JEI (Just Enough Items) installed so you can see all the reci
 
 ## Basic Steps
 
-Craft a backpack. Craft an upgrade. Add the upgrade to the backpack. Revel in the newfound functionality. Increase the tier of the backpack. Add more upgrades. Repeat and enjoy!
+Craft a backpack. Craft an upgrade. Add the upgrade to the backpack. Revel in the newfound functionality. Increase the tier of the backpack. Find your life's meaning in that storage space increase and upgrade points boost. Add more upgrades, because you can now. Do it again. Get lost in a sea of features and lose yourself to convenient storage.
 
 ## What Next?
 
