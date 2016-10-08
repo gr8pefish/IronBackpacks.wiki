@@ -4,7 +4,7 @@ Make sure you have JEI (Just Enough Items) installed so you can see all the reci
 
 ## Basic Steps
 
-Craft a backpack. Add upgrades to it. Increase the tier of the backpack. Add more upgrades. Enjoy!
+Craft a backpack. Craft an upgrade. Add the upgrade to the backpack. Revel in the newfound functionality. Increase the tier of the backpack. Add more upgrades. Repeat and enjoy!
 
 ## What Next?
 
