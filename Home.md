@@ -1,6 +1,6 @@
 #Welcome to the Iron Backpacks wiki!
 
-This wiki applied to Iron Backpacks version 2.2.x
+This wiki applied to Iron Backpacks version 2.2.x (i.e. Minecraft 1.10.2+)
 
 ## About
 
@@ -22,4 +22,4 @@ Check out the sidebar to the right to select the information you need.
 
 Note: This Wiki is a living source of documentation, in that it may change as the mod itself changes. Furthermore, expect the relevant information to be applicable only for the latest, supported version of the mod.
 
-Note 2: This Wiki is a work in progress. Expect more content!
+Note 2: This Wiki is a work in progress. I'm really busy with school, but you can still expect more content to be added incrementally!
