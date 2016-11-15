@@ -4,4 +4,4 @@ Here are just a couple of clarifications I want to make regarding Direwolf20's a
 
 * You can toggle the sort button to sort by item id or by alphabetical, localized item name (right click the sort button to toggle modes, just look at the tooltip).
 
-* Note that there is a JEI page dedicated to adding and removing upgrades, check them out for more details!
+* Note that there are JEI pages dedicated to both adding and removing upgrades, check them out for more details!
