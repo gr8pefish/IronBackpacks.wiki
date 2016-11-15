@@ -1,0 +1,7 @@
+Here are just a couple of clarifications I want to make regarding Direwolf20's awesome mod spotlight.
+
+* You don’t have to have the nesting upgrade to right click on another backpack to open it directly! It can be done with, for example, two backpacks on your hotbar side by side.
+
+* You can toggle the sort button to sort by item id or by alphabetical, localized item name (right click the sort button to toggle modes, just look at the tooltip).
+
+* Note that there is a JEI page dedicated to adding and removing upgrades, check them out for more details!
