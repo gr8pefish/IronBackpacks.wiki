@@ -12,7 +12,7 @@
 **Upgrades**
   * Overview
   * [Button Upgrade](https://github.com/gr8pefish/IronBackpacks/wiki/Button-Upgrade)
-  * Compression Upgrades
+  * [Compression Upgrades](https://github.com/gr8pefish/IronBackpacks/wiki/Compression-Upgrades)
     * Compression Upgrade
     * Small Compression Upgrade
     * Decompressing Upgrade
