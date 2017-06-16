@@ -4,7 +4,7 @@ The compression upgrades craft items _when they are picked up_ by your backpack.
 
 (ToDo: Picture here)
 
-* The **small compression upgrade** crafts items in a 2 by 2 grid. For example, if sand is specified in the filter it will attempt to turn into sandstone when 4 ore more are picked up. 
+* The **small compression upgrade** crafts items in a 2 by 2 grid. For example, if sand is specified in the filter it will attempt to turn into sandstone when 4 or more are picked up. 
 
 (ToDo: Picture here)
 
