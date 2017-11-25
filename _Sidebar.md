@@ -39,7 +39,11 @@
 
 **Other**
 * [Cross-Mod Integration](https://github.com/gr8pefish/IronBackpacks/wiki/Mod-Integration)
-* [IB Best Backpacks](https://github.com/gr8pefish/IronBackpacks/wiki/Iron-Backpacks-Best-Backpacks)
+* [Why You Should Use This Mod](https://github.com/gr8pefish/IronBackpacks/wiki/Iron-Backpacks-Best-Backpacks)
 * Miscellaneous
   * Permissions
   * Credits 
+
+**Internal**
+* [Why Rewrite](https://github.com/gr8pefish/IronBackpacks/wiki/Why-Rewrite)
+* [Design Doc 1.12+](https://docs.google.com/document/d/1sxo9yS3YWjuU3Lpo7QMFDknvGjqcvSE3zhAFPCDEyOw/edit?usp=sharing)
