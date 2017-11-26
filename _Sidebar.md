@@ -45,5 +45,4 @@
   * Credits 
 
 **Development Process**
-* [Why the 1.12 Rewrite?](https://github.com/gr8pefish/IronBackpacks/wiki/Why-the-1.12-Rewrite%3F)
 * [Design Doc 1.12+](https://docs.google.com/document/d/1sxo9yS3YWjuU3Lpo7QMFDknvGjqcvSE3zhAFPCDEyOw/edit?usp=sharing)
