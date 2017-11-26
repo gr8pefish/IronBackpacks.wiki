@@ -1,6 +1,6 @@
 ### Summary
 * Address code debt
-  * Fixes reoccurring bugs
+  * Fixes recurring bugs
   * Makes development easier
 * Improve API for greater flexibility
 * Increase abstraction to allow simpler porting
