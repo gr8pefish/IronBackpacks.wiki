@@ -16,8 +16,8 @@
     * Compression Upgrade
     * Small Compression Upgrade
     * Decompressing Upgrade
-  * Damage Bar Upgrade
-  * Filter Upgrades
+  * [Damage Bar Upgrade](https://github.com/gr8pefish/IronBackpacks/wiki/Damage-Bar-Upgrade)
+  * [Filter Upgrades](https://github.com/gr8pefish/IronBackpacks/wiki/Filter-Upgrades)
     * Basic Filter Upgrade
     * Fuzzy Filter Upgrade
     * Ore Dictionary Filter Upgrade
@@ -25,12 +25,12 @@
     * Mining Filter Upgrade
     * Advanced Filter Upgrade
     * Void Filter Upgrade
-  * Resupply Upgrade
+  * [Resupply Upgrade](https://github.com/gr8pefish/IronBackpacks/wiki/Resupply-Upgrade)
   * Nesting Upgrades
     * Nesting Upgrade
     * Advanced Nesting Upgrade
   * Depth Upgrade
-  * Quick Deposit Upgrades
+  * [Quick Deposit Upgrades](https://github.com/gr8pefish/IronBackpacks/wiki/Quick-Deposit-Upgrades)
     * Quick Deposit Upgrade
     * Precise Quick Deposit Upgrade
   * Eternity Upgrade
